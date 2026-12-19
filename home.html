@@ -1,0 +1,68 @@
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Searchable Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Government GR Repository</h1>
+        <p>Your centralized repository for all government GRs and circulars</p>
+    </header>
+
+    <!-- Search Section --> 
+    <div class="search-section">
+        <label for="department">विभागाचे नाव:</label>
+        <select id="department">
+            <option value="all">-- सर्व विभाग --</option>
+            <option value="कृषी, पशुसंवर्धन, दुगधव्यवसाय, मत्स्यव्यवसाय   विभाग">कृषी, पशुसंवर्धन, दुगधव्यवसाय, मत्स्यव्यवसाय   विभाग</option>
+            <option value="गृह विभाग">गृह विभाग</option>
+            <option value="सार्वजनिक आरोग्य विभाग">सार्वजनिक आरोग्य विभाग</option>
+            <option value="सहकार">सहकार विभाग</option>
+            <option value="वित्त विभाग">वित्त विभाग</option>
+            <option value="महिला व बाल विकास विभाग">महिला व बाल विकास विभाग</option>
+            <option value="उच्च व तंत्र शिक्षण विभाग">उच्च व तंत्र शिक्षण विभाग</option>
+            <option value="अल्पसंख्याक विकास विभाग">अल्पसंख्याक विकास विभाग</option>
+        </select>
+
+        <label for="from-date">दिनांकापासून:</label>
+        <input type="date" id="from-date">
+
+        <label for="to-date">दिनांकापर्यंत:</label>
+        <input type="date" id="to-date">
+
+        <label for="title-search">शीर्षक शोधा:</label>
+        <input type="text" id="title-search" placeholder="शीर्षक शोधा">
+
+        <button id="search-btn">शोधा</button>
+        <button id="reset-btn">पुन्हा करा</button>
+    </div>
+
+    <div class="table-section">
+        <table id="data-table">
+            <thead>
+                <tr>
+                    <th>अक्रमांक</th>
+                    <th>विभागाचे नाव</th>
+                    <th>शीर्षक</th>
+                    <th>संकेतांक क्रमांक</th>
+                    <th>जी.आर. दिनांक</th>
+                    <th>आकार (KB)</th>
+                    <th>डाउनलोड</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Table rows will be inserted dynamically using JavaScript -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+
+</body> 
+</html>
